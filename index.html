@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raijin Family - Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="images/logo.png" class="logo logo-pulse" alt="Logo Raijin">
+    <nav>
+        <a href="index.html" class="active">Accueil</a>
+        <a href="hub.html">Twitch Hub</a>
+        <a href="team.html">Team</a>
+        <a href="recrutement.html">Recrutement</a>
+        <a href="contact.html">Contact</a>
+        <a href="#" id="loginBtn" class="login-link">Connexion</a>
+    </nav>
+</header>
+
+<section class="section fade-in">
+    <h1 class="neon-title">Bienvenue dans la Raijin Family ⚡</h1>
+    <p>La team officielle des éclairs les plus rapides de Twitch.</p>
+</section>
+
+<footer>
+    © 2025 Raijin Family — Powered by Thunder ⚡ <br>
+    <a href="mentions-legales.html" style="color: #9aa8b2; font-size: 12px; text-decoration: none;">Mentions Légales & RGPD</a>
+</footer>
+
+<div id="loginModal" class="modal-overlay">
+    <div class="modal-box card">
+        <span class="close-btn">&times;</span>
+        <h2 class="neon-title">Connexion ⚡</h2>
+        <form id="loginForm">
+            <input type="text" placeholder="Pseudo / Email" required>
+            <input type="password" placeholder="Mot de passe" required>
+            <button type="submit" class="btn main-btn" style="width:100%">Se connecter</button>
+        </form>
+        <p style="margin-top:15px; font-size:12px; color:#9aa8b2;">Pas de compte ? <a href="inscription.html" style="color:#6ee7ff">Créer un compte</a></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
